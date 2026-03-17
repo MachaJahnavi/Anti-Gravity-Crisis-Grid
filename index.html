@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Anti-Gravity Crisis Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="title">🚨 Anti-Gravity Crisis Grid</h1>
+        <p class="subtitle">Decentralized Emergency Communication Without Internet</p>
+
+        <div class="dashboard">
+
+            <button onclick="triggerAlert('🔥 Fire Alert')">🔥 Fire Alert</button>
+            <button onclick="triggerAlert('🏥 Medical Alert')">🏥 Medical Alert</button>
+            <button onclick="triggerAlert('🛡 Security Alert')">🛡 Security Alert</button>
+            <button class="sos" onclick="sendSOS()">🚨 SOS</button>
+
+            <button onclick="findHospital()">Find Nearby Hospitals</button>
+            <button onclick="findClinic()">Find Nearby Clinics</button>
+
+        </div>
+        <button onclick="getLocation()">📍 Share My Location</button>
+
+        <p id="location"></p>
+
+        <h2>Mesh Network</h2>
+
+        <div class="network">
+
+            <div class="node">Device 1</div>
+            <div class="node">Device 2</div>
+            <div class="node">Device 3</div>
+            <div class="node">Device 4</div>
+            <div class="node">Device 5</div>
+            <div class="node">Device 6</div>
+
+        </div>
+
+        <h2>Active Alerts</h2>
+        <div id="alerts"></div>
+
+        <h2>Incident Log</h2>
+        <ul id="log"></ul>
+
+    </div>
+    <div class="logout-container">
+        <button onclick="logout()" class="logout-btn">Logout</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
